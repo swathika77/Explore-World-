@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExploreWorld | Premium & Luxury Travel Agency</title>
+    <!-- Google Fonts - Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. Navigation Bar -->
+    <header class="navbar-header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-compass logo-icon"></i>Explore<span>World</span>
+            </a>
+            
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-toggle-btn">
+                <span class="hamburger"></span>
+            </label>
+
+            <nav class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#destinations">Destinations</a>
+                <a href="#packages">Packages</a>
+                <a href="#about">About</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#contact">Contact</a>
+                <a href="#" class="admin-nav-link" id="admin-btn"><i class="fa-solid fa-user-gear"></i> Admin Panel</a>
+                <a href="#packages" class="btn btn-nav-mobile">Book Now</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#packages" class="btn btn-primary btn-nav">Book Now</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-tagline">Venture into the Extraordinary</span>
+                <h1 class="hero-title">Discover Your Next Adventure</h1>
+                <p class="hero-subtitle">Experience curated luxury journeys to the world's most breathtaking destinations. Handcrafted itineraries designed just for your wanderlust.</p>
+                <div class="hero-buttons">
+                    <a href="#packages" class="btn btn-primary">Explore Tours <i class="fa-solid fa-arrow-trend-up btn-icon"></i></a>
+                    <a href="#contact" class="btn btn-secondary">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Popular Destinations -->
+    <section id="destinations" class="section destinations-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tagline">Curated Escapes</span>
+                <h2 class="section-title">Popular Destinations</h2>
+                <div class="section-line"></div>
+                <p class="section-desc">Handpicked visual masterpieces offering unique cultures, stunning views, and unmatched luxury experiences.</p>
+            </div>
+
+            <div class="destinations-grid">
+                <!-- Bali -->
+                <div class="destination-card">
+                    <div class="dest-img-container">
+                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80" alt="Bali, Indonesia" class="dest-img">
+                        <span class="dest-tag">Tropical</span>
+                    </div>
+                    <div class="dest-content glass-card">
+                        <h3 class="dest-title">Bali, Indonesia</h3>
+                        <p class="dest-text">Immerse yourself in lush volcanic forests, historic temples, and pristine golden sand beaches.</p>
+                        <div class="dest-footer">
+                            <span class="dest-price">From <strong>&#8377;1,00,716</strong></span>
+                            <a href="#contact" class="dest-btn">Explore <i class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Switzerland -->
+                <div class="destination-card">
+                    <div class="dest-img-container">
+                        <img src="https://images.unsplash.com/photo-1502784444187-359ac186c5bb?auto=format&fit=crop&w=800&q=80" alt="Swiss Alps, Switzerland" class="dest-img">
+                        <span class="dest-tag">Alpine</span>
+                    </div>
+                    <div class="dest-content glass-card">
+                        <h3 class="dest-title">Swiss Alps, Switzerland</h3>
+                        <p class="dest-text">Marvel at majestic snow-capped peaks, scenic train rides, and charming mountainside villages.</p>
+                        <div class="dest-footer">
+                            <span class="dest-price">From <strong>&#8377;2,09,916</strong></span>
+                            <a href="#contact" class="dest-btn">Explore <i class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Maldives -->
+                <div class="destination-card">
+                    <div class="dest-img-container">
+                        <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=800&q=80" alt="Maldives" class="dest-img">
+                        <span class="dest-tag">Luxury</span>
+                    </div>
+                    <div class="dest-content glass-card">
+                        <h3 class="dest-title">Maldives Islands</h3>
+                        <p class="dest-text">Unwind in ultra-exclusive overwater bungalows surrounded by crystal clear turquoise waters.</p>
+                        <div class="dest-footer">
+                            <span class="dest-price">From <strong>&#8377;3,02,316</strong></span>
+                            <a href="#contact" class="dest-btn">Explore <i class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dubai -->
+                <div class="destination-card">
+                    <div class="dest-img-container">
+                        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80" alt="Dubai, UAE" class="dest-img">
+                        <span class="dest-tag">Modern</span>
+                    </div>
+                    <div class="dest-content glass-card">
+                        <h3 class="dest-title">Dubai, UAE</h3>
+                        <p class="dest-text">Experience futuristic architecture, luxury desert safaris, and elite shopping experiences.</p>
+                        <div class="dest-footer">
+                            <span class="dest-price">From <strong>&#8377;1,59,516</strong></span>
+                            <a href="#contact" class="dest-btn">Explore <i class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Paris -->
+                <div class="destination-card">
+                    <div class="dest-img-container">
+                        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80" alt="Paris, France" class="dest-img">
+                        <span class="dest-tag">Heritage</span>
+                    </div>
+                    <div class="dest-content glass-card">
+                        <h3 class="dest-title">Paris, France</h3>
+                        <p class="dest-text">Walk down the romantic boulevards, enjoy fine dining, and admire timeless historic landmarks.</p>
+                        <div class="dest-footer">
+                            <span class="dest-price">From <strong>&#8377;1,34,316</strong></span>
+                            <a href="#contact" class="dest-btn">Explore <i class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Japan -->
+                <div class="destination-card">
+                    <div class="dest-img-container">
+                        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80" alt="Kyoto, Japan" class="dest-img">
+                        <span class="dest-tag">Culture</span>
+                    </div>
+                    <div class="dest-content glass-card">
+                        <h3 class="dest-title">Kyoto & Tokyo, Japan</h3>
+                        <p class="dest-text">Explore neon-lit modern cityscapes harmoniously blended with heritage temples and gardens.</p>
+                        <div class="dest-footer">
+                            <span class="dest-price">From <strong>&#8377;1,84,716</strong></span>
+                            <a href="#contact" class="dest-btn">Explore <i class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Why Choose Us -->
+    <section id="about" class="section why-choose-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tagline">Why Choose Us</span>
+                <h2 class="section-title">Elevating Your Journey</h2>
+                <div class="section-line"></div>
+                <p class="section-desc">We combine luxury hospitality with effortless travel planning, ensuring your dream vacation is executed flawlessly.</p>
+            </div>
+
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card glass-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-tags feature-icon"></i>
+                    </div>
+                    <h3 class="feature-title">Best Price Guarantee</h3>
+                    <p class="feature-text">Enjoy premium and ultra-luxury journeys while receiving guaranteed value matching top global rates.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card glass-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-map-location-dot feature-icon"></i>
+                    </div>
+                    <h3 class="feature-title">Expert Tour Guides</h3>
+                    <p class="feature-text">Our local experts and travel concierges possess deep regional knowledge, ensuring authentic insights.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card glass-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-headset feature-icon"></i>
+                    </div>
+                    <h3 class="feature-title">24/7 Customer Support</h3>
+                    <p class="feature-text">A dedicated guest services team is always at your service, ensuring seamless, stress-free journeys.</p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feature-card glass-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-shield-halved feature-icon"></i>
+                    </div>
+                    <h3 class="feature-title">Safe & Comfortable Travel</h3>
+                    <p class="feature-text">Top-tier health protocols, secure transit arrangements, and premium accommodations for peace of mind.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Tour Packages -->
+    <section id="packages" class="section packages-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tagline">Exclusive Deals</span>
+                <h2 class="section-title">Popular Tour Packages</h2>
+                <div class="section-line"></div>
+                <p class="section-desc">Browse our top-rated, fully curated luxury travel programs crafted for individuals, couples, and families.</p>
+            </div>
+
+            <div class="packages-grid" id="packages-grid">
+                <!-- Will be populated dynamically by app.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Customer Testimonials -->
+    <section id="testimonials" class="section testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tagline">Client Stories</span>
+                <h2 class="section-title">What Our Travelers Say</h2>
+                <div class="section-line"></div>
+                <p class="section-desc">Read about the memorable adventures and flawless execution experienced by our luxury travelers.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card glass-card">
+                    <div class="testimonial-rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Absolute trip of a lifetime! The overwater villas in Maldives were dreamlike, and the staff were incredibly helpful. Highly recommend ExploreWorld!"</p>
+                    <div class="testimonial-user">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&h=150&q=80" alt="Sarah Jenkins" class="user-avatar">
+                        <div class="user-info">
+                            <h4 class="user-name">Sarah Jenkins</h4>
+                            <span class="user-country">United Kingdom</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card glass-card">
+                    <div class="testimonial-rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Switzerland was breath-taking. The itinerary was perfectly balanced between action and relaxation. Excellent guide support!"</p>
+                    <div class="testimonial-user">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&h=150&q=80" alt="Michael Chen" class="user-avatar">
+                        <div class="user-info">
+                            <h4 class="user-name">Michael Chen</h4>
+                            <span class="user-country">Canada</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card glass-card">
+                    <div class="testimonial-rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"I'm very particular about travel plans, but ExploreWorld exceeded every expectation. Every detail was seamless, safe, and luxurious."</p>
+                    <div class="testimonial-user">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&h=150&q=80" alt="Emma Watson" class="user-avatar">
+                        <div class="user-info">
+                            <h4 class="user-name">Emma Watson</h4>
+                            <span class="user-country">Australia</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Gallery -->
+    <section class="section gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tagline">Visual Inspiration</span>
+                <h2 class="section-title">Wanderlust Gallery</h2>
+                <div class="section-line"></div>
+                <p class="section-desc">A snapshot of beautiful moments captured by our travelers across scenic horizons around the globe.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- item 1 -->
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Beaches" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Beaches</span>
+                    </div>
+                </div>
+                <!-- item 2 -->
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" alt="Mountains" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Mountains</span>
+                    </div>
+                </div>
+                <!-- item 3 -->
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=80" alt="Cities" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Cities</span>
+                    </div>
+                </div>
+                <!-- item 4 -->
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=80" alt="Forests" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Forests</span>
+                    </div>
+                </div>
+                <!-- item 5 -->
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1533240332313-0db49b439ad3?auto=format&fit=crop&w=800&q=80" alt="Adventure" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Adventure</span>
+                    </div>
+                </div>
+                <!-- item 6 -->
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=800&q=80" alt="Luxury Resorts" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Luxury Resorts</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Travel Statistics -->
+    <section class="section stats-section">
+        <div class="stats-bg-overlay"></div>
+        <div class="container stats-container">
+            <!-- Stat 1 -->
+            <div class="stat-card">
+                <div class="stat-icon-wrapper"><i class="fa-solid fa-users"></i></div>
+                <div class="stat-number">20,000+</div>
+                <div class="stat-label">Happy Travelers</div>
+            </div>
+            <!-- Stat 2 -->
+            <div class="stat-card">
+                <div class="stat-icon-wrapper"><i class="fa-solid fa-earth-americas"></i></div>
+                <div class="stat-number">150+</div>
+                <div class="stat-label">Destinations</div>
+            </div>
+            <!-- Stat 3 -->
+            <div class="stat-card">
+                <div class="stat-icon-wrapper"><i class="fa-solid fa-award"></i></div>
+                <div class="stat-number">10</div>
+                <div class="stat-label">Years Experience</div>
+            </div>
+            <!-- Stat 4 -->
+            <div class="stat-card">
+                <div class="stat-icon-wrapper"><i class="fa-solid fa-star"></i></div>
+                <div class="stat-number">4.9/5</div>
+                <div class="stat-label">Customer Rating</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Newsletter Section -->
+    <section class="section newsletter-section">
+        <div class="container">
+            <div class="newsletter-wrapper glass-card">
+                <div class="newsletter-content">
+                    <h2 class="newsletter-title">Subscribe to Our Newsletter</h2>
+                    <p class="newsletter-subtitle">Receive seasonal updates, exclusive luxury itineraries, and member-only flight credits right to your inbox.</p>
+                </div>
+                <form class="newsletter-form" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Enter your email address" class="newsletter-input" required>
+                    <button type="submit" class="btn btn-primary btn-newsletter">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tagline">Get In Touch</span>
+                <h2 class="section-title">Plan Your Next Trip</h2>
+                <div class="section-line"></div>
+                <p class="section-desc">Reach out to our premium travel planners today, and let's craft the perfect custom itinerary for you.</p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Info block -->
+                <div class="contact-info-block glass-card">
+                    <h3 class="contact-block-title">Contact Information</h3>
+                    <p class="contact-block-subtitle">Our booking office is open Monday through Saturday for luxury consults.</p>
+                    
+                    <div class="info-list">
+                        <div class="info-item">
+                            <i class="fa-solid fa-location-dot info-icon"></i>
+                            <div class="info-text">
+                                <strong>Headquarters:</strong>
+                                <span>789 Luxury Boulevard, Suite 500, New York, NY 10001</span>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="fa-solid fa-phone info-icon"></i>
+                            <div class="info-text">
+                                <strong>Phone Support:</strong>
+                                <span>+1 (800) 555-TRIP (8747)</span>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="fa-solid fa-envelope info-icon"></i>
+                            <div class="info-text">
+                                <strong>Email Address:</strong>
+                                <span>bookings@exploreworld.com</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-socials">
+                        <h4 class="socials-title">Follow Our Journeys</h4>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon-link"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" class="social-icon-link"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#" class="social-icon-link"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="social-icon-link"><i class="fa-brands fa-pinterest-p"></i></a>
+                            <a href="#" class="social-icon-link"><i class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form block -->
+                <div class="contact-form-block glass-card">
+                    <h3 class="contact-block-title">Send a Message</h3>
+                    <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="form-name" class="form-label">Full Name</label>
+                                <input type="text" id="form-name" placeholder="John Doe" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email" class="form-label">Email Address</label>
+                                <input type="email" id="form-email" placeholder="john@example.com" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message" class="form-label">Your Message</label>
+                            <textarea id="form-message" rows="5" placeholder="Share your vacation desires or destinations..." class="form-control" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">Send Message <i class="fa-solid fa-paper-plane btn-icon-right"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. Footer -->
+    <footer class="footer-section">
+        <div class="container footer-grid">
+            <!-- Brand col -->
+            <div class="footer-col footer-brand-col">
+                <a href="#" class="logo footer-logo">
+                    <i class="fa-solid fa-compass logo-icon"></i>Explore<span>World</span>
+                </a>
+                <p class="footer-desc text-muted">Crafting extraordinary stories through custom luxury travels for over a decade. Discover the hidden gems of our beautiful planet with us.</p>
+                <div class="footer-social-icons">
+                    <a href="#" class="footer-social-link"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="footer-social-link"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="footer-social-link"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="footer-social-link"><i class="fa-brands fa-pinterest-p"></i></a>
+                </div>
+            </div>
+
+            <!-- Links col 1 -->
+            <div class="footer-col">
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#destinations">Destinations</a></li>
+                    <li><a href="#packages">Tour Packages</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Links col 2 -->
+            <div class="footer-col">
+                <h4 class="footer-title">Popular Destinations</h4>
+                <ul class="footer-links">
+                    <li><a href="#destinations">Bali, Indonesia</a></li>
+                    <li><a href="#destinations">Swiss Alps, Switzerland</a></li>
+                    <li><a href="#destinations">Maldives Islands</a></li>
+                    <li><a href="#destinations">Dubai, UAE</a></li>
+                    <li><a href="#destinations">Paris, France</a></li>
+                    <li><a href="#destinations">Tokyo, Japan</a></li>
+                </ul>
+            </div>
+
+            <!-- Links col 3 -->
+            <div class="footer-col">
+                <h4 class="footer-title">Travel Services</h4>
+                <ul class="footer-links">
+                    <li><a href="#packages">Custom Planning</a></li>
+                    <li><a href="#packages">Luxury Private Tours</a></li>
+                    <li><a href="#packages">Group Excursions</a></li>
+                    <li><a href="#packages">Corporate Travel</a></li>
+                    <li><a href="#packages">Cruise & Resort Booking</a></li>
+                    <li><a href="#packages">Premium Visa Support</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright-text">&copy; 2026 ExploreWorld Travel Agency. All rights reserved. Crafted with luxury.</p>
+                <div class="footer-legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================================================
+         MODALS & OVERLAYS (CRUD Operations)
+         ========================================================================== -->
+
+    <!-- Toast Notifications Container -->
+    <div id="toast-container"></div>
+
+    <!-- Booking Form Modal -->
+    <div id="booking-modal" class="modal-overlay">
+        <div class="modal-container">
+            <div class="modal-header">
+                <h3 class="modal-title">Book Your Adventure</h3>
+                <button class="modal-close" onclick="closeModal('booking-modal')">&times;</button>
+            </div>
+            <form id="booking-form" class="modal-form" onsubmit="event.preventDefault();">
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label for="booking-package-display" class="form-label">Selected Destination</label>
+                        <input type="text" id="booking-package-display" class="form-control" readonly style="background: rgba(0,0,0,0.03); color: var(--text-light);">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="booking-name" class="form-label">Full Name *</label>
+                            <input type="text" id="booking-name" class="form-control" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="booking-email" class="form-label">Email Address *</label>
+                            <input type="email" id="booking-email" class="form-control" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="booking-phone" class="form-label">Phone Number *</label>
+                            <input type="tel" id="booking-phone" class="form-control" placeholder="+1 (555) 000-0000" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="booking-date" class="form-label">Preferred Date *</label>
+                            <input type="date" id="booking-date" class="form-control" required>
+                        </div>
+                    </div>
+                    <div class="form-group" style="margin-top: 10px;">
+                        <label for="booking-guests" class="form-label">Number of Guests *</label>
+                        <input type="number" id="booking-guests" class="form-control" min="1" max="20" value="1" required>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn" style="background: rgba(0,0,0,0.05); color: var(--text-light); border-radius: 50px;" onclick="closeModal('booking-modal')">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Confirm Booking</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Package Editor Modal (Create/Update) -->
+    <div id="package-modal" class="modal-overlay">
+        <div class="modal-container">
+            <div class="modal-header">
+                <h3 id="package-modal-title" class="modal-title">Add New Travel Package</h3>
+                <button class="modal-close" onclick="closeModal('package-modal')">&times;</button>
+            </div>
+            <form id="package-form" class="modal-form" onsubmit="event.preventDefault();">
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label for="pkg-title" class="form-label">Package Title *</label>
+                        <input type="text" id="pkg-title" class="form-control" placeholder="e.g. Bali Paradise Escape" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="pkg-duration" class="form-label">Duration *</label>
+                            <input type="text" id="pkg-duration" class="form-control" placeholder="e.g. 5 Days" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="pkg-price" class="form-label">Price (INR) *</label>
+                            <input type="number" id="pkg-price" class="form-control" placeholder="e.g. 1,09,116" min="0" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="pkg-rating" class="form-label">Rating (1.0 - 5.0) *</label>
+                            <input type="number" id="pkg-rating" class="form-control" min="1" max="5" step="0.1" value="5.0" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="pkg-badge" class="form-label">Badge/Tag</label>
+                            <input type="text" id="pkg-badge" class="form-control" placeholder="e.g. Best Seller, Scenic, Cultured">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="pkg-image" class="form-label">Image URL</label>
+                        <input type="url" id="pkg-image" class="form-control" placeholder="https://images.unsplash.com/... (optional)">
+                        <span class="form-help-text">Leave blank to use a default luxury travel cover image.</span>
+                    </div>
+                    <div class="form-group" style="margin-top: 10px;">
+                        <label for="pkg-desc" class="form-label">Description *</label>
+                        <textarea id="pkg-desc" class="form-control" rows="3" placeholder="Provide a summary of the accommodation, itinerary highlight, and dining details..." required></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn" style="background: rgba(0,0,0,0.05); color: var(--text-light); border-radius: 50px;" onclick="closeModal('package-modal')">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Save Package</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Admin Portal Dashboard Modal -->
+    <div id="admin-portal" class="modal-overlay">
+        <div class="modal-container admin-portal-container">
+            <div class="modal-header">
+                <span class="logo admin-header-logo">
+                    <i class="fa-solid fa-compass logo-icon"></i>Explore<span>World</span> Admin Portal
+                </span>
+                <button class="modal-close" id="close-admin-btn">&times;</button>
+            </div>
+            
+            <div class="admin-dashboard-layout">
+                <!-- Navigation Tabs -->
+                <div class="admin-tabs-nav">
+                    <button class="admin-tab-btn active" data-tab="packages">
+                        <i class="fa-solid fa-plane-departure" style="margin-right: 6px;"></i>Travel Packages
+                    </button>
+                    <button class="admin-tab-btn" data-tab="bookings">
+                        <i class="fa-solid fa-address-book" style="margin-right: 6px;"></i>Guest Bookings
+                    </button>
+                </div>
+
+                <!-- Tab 1: Packages Panel -->
+                <div id="packages-tab" class="admin-tab-content active">
+                    <div class="tab-controls-header">
+                        <div class="search-wrapper">
+                            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                            <input type="text" id="package-search" class="search-input" placeholder="Search packages...">
+                        </div>
+                        <button onclick="openModal('package-modal')" class="btn btn-primary" style="padding: 0.6rem 1.6rem; border-radius: 50px;">
+                            <i class="fa-solid fa-plus" style="margin-right: 8px;"></i>Add New Package
+                        </button>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>Package Name</th>
+                                    <th>Duration</th>
+                                    <th>Total Price</th>
+                                    <th>Badge/Tag</th>
+                                    <th>Rating</th>
+                                    <th style="width: 100px;">Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="admin-packages-table-body">
+                                <!-- Loaded dynamically via app.js -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Tab 2: Bookings Panel -->
+                <div id="bookings-tab" class="admin-tab-content">
+                    <div class="tab-controls-header">
+                        <div class="search-wrapper">
+                            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                            <input type="text" id="booking-search" class="search-input" placeholder="Search bookings by guest, email, status...">
+                        </div>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Guest Details</th>
+                                    <th>Package</th>
+                                    <th>Travel Date</th>
+                                    <th>Guests</th>
+                                    <th>Status</th>
+                                    <th style="width: 80px;">Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="admin-bookings-table-body">
+                                <!-- Loaded dynamically via app.js -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script Entry -->
+    <script src="app.js"></script>
+</body>
+</html>
